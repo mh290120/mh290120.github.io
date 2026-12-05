@@ -12,6 +12,11 @@ footer{background:var(--navy);color:#d9e7f3;text-align:center;padding:25px 20px}
 .gcu-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 26px}.gcu-stats div{background:var(--bg);border:1px solid var(--border);border-radius:8px;text-align:center;padding:12px 8px}.gcu-stats strong{display:block;color:var(--blue);font-size:1.7rem;line-height:1.2}.gcu-stats span{font-size:.88rem;color:var(--muted)}.gcu-record{margin-top:24px;border:1px solid var(--border);border-radius:8px;padding:14px;background:var(--bg)}.gcu-record summary{cursor:pointer;font-weight:bold;color:var(--navy)}.gcu-table-wrap{overflow-x:auto}.gcu-record table{border-collapse:collapse;width:100%;font-size:.88rem;background:white}.gcu-record th,.gcu-record td{padding:9px;border-bottom:1px solid var(--border);text-align:left}.gcu-record thead{background:var(--navy);color:white}.gcu-record tbody tr:nth-child(even){background:var(--bg)}.gcu-record tfoot{font-weight:bold}.gcu-record td:nth-child(2),.gcu-record td:nth-child(6){white-space:nowrap}@media(max-width:500px){.gcu-stats{grid-template-columns:1fr}.gcu-record{padding:10px}}
 
 .additional-logo{display:block;width:220px;max-width:100%;height:85px;object-fit:contain;object-position:left center;margin-bottom:12px}.additional-teaching .institution-note{margin-bottom:14px}
+
+.teaching-career-stat{margin:20px 0 22px;padding:18px 24px;text-align:center;border:1px solid #c5d8cc;border-top:4px solid #49745c;border-radius:10px;background:#edf5ef;color:#102a43;}
+.teaching-career-stat strong{display:block;font-size:2.8rem;line-height:1.1;color:#315e48;}
+.teaching-career-stat .stat-label{display:block;font-size:1.15rem;font-weight:bold;margin-top:5px;}
+.teaching-career-stat .stat-context{display:block;font-size:.9rem;color:#425b50;margin-top:3px;}
 </style><link rel="stylesheet" href="style.css?v=8">
 </head><body>
 <div id="site-header"></div>
@@ -19,9 +24,14 @@ footer{background:var(--navy);color:#d9e7f3;text-align:center;padding:25px 20px}
 
     <section class="card">
       <h2>Teaching</h2>
+      <div class="teaching-career-stat">
+        <strong>70+</strong>
+        <span class="stat-label">University Courses and Sections Taught</span>
+        <span class="stat-context">Across seven universities in Canada, the United States and Pakistan</span>
+      </div>
 
       <p>
-        I have more than fifteen years of university teaching experience across Canada, the United States, and Pakistan. Throughout my academic career, I have taught more than 70 courses and course sections at undergraduate and graduate levels, spanning mathematics, computer science, and engineering programs. My teaching covers abstract algebra, commutative algebra, algebraic geometry, calculus, differential equations, discrete mathematics, optimization, probability and statistics, topology, and graph theory.
+        I have more than fifteen years of university teaching experience across Canada, the United States, and Pakistan. Throughout my academic career, I have taught more than 70 university courses and course sections at undergraduate and graduate levels across seven universities, including my regular and visiting faculty appointments. In addition, my college-level teaching at Government College University Lahore brings the total to at least 80 course offerings and sections. My teaching covers abstract algebra, commutative algebra, algebraic geometry, calculus, differential equations, discrete mathematics, optimization, probability and statistics, topology, and graph theory.
       </p>
     </section>
 
@@ -126,6 +136,7 @@ footer{background:var(--navy);color:#d9e7f3;text-align:center;padding:25px 20px}
 
 <p class="institution-note">Lecturer, Assistant Professor and Associate Professor | 2007–2023</p>
 <p>During my appointments at GCU Lahore, I taught mathematics at undergraduate and graduate levels. The documented teaching record below covers selected periods (2014–2019 and 2021–2022) and represents only a portion of my teaching experience at GCU, which also includes courses taught before and after this period.</p>
+<!-- Hidden teaching summary: remove these comment markers to restore.
 <h3>Documented Teaching Highlights (2014–2019 and 2021–2022)</h3><div class="gcu-stats"><div><strong>57</strong><span>Documented course entries</span></div><div><strong>171</strong><span>Listed teaching credit hours</span></div><div><strong>30</strong><span>Distinct course codes</span></div></div>
 <h3>Courses Taught by Subject Area</h3>
 <div class="grouped">
@@ -172,6 +183,8 @@ footer{background:var(--navy);color:#d9e7f3;text-align:center;padding:25px 20px}
 <li><span class="course-title">Algebraic Geometry</span><span class="course-term">MATH-7102</span></li>
 </ul>
 </details>
+-->
+
 <details class="gcu-record"><summary>Selected Teaching Record (2014–2019) — 41 course sections</summary><p class="institution-note">All entries carry three credit hours. Term labels follow the original teaching record.</p><div class="gcu-table-wrap" tabindex="0" role="region" aria-label="Detailed teaching record"><table><thead><tr><th scope="col">#</th><th scope="col">Term</th><th scope="col">Program</th><th scope="col">Semester</th><th scope="col">Course title</th><th scope="col">Code</th><th scope="col">Credits</th></tr></thead><tbody>
 <tr><td>1</td><td>Winter 2014</td><td>B.S. (Hons.)</td><td>V</td><td>Algebra II</td><td>MATH-3101</td><td>3</td></tr>
 <tr><td>2</td><td>Winter 2014</td><td>M.Sc.</td><td>I</td><td>Vector and Tensor Analysis</td><td>MATH-306</td><td>3</td></tr>
@@ -267,7 +280,7 @@ footer{background:var(--navy);color:#d9e7f3;text-align:center;padding:25px 20px}
       <img class="additional-logo" src="itu-logo.png" alt="Information Technology University (ITU) logo">
       <h2 class="section-title">Information Technology University (ITU)</h2>
       <p class="institution-note">Lahore, Pakistan<br>Visiting Mathematics Faculty | Winter 2015</p>
-      <p>I taught mathematics course to electrical engineering students.</p>
+      <p>I taught mathematics to electrical engineering students.</p>
       <ul class="course-list">
         <li><div><span class="course-title">Complex Variables and Transforms</span><br><span style="color:var(--muted);font-size:.92rem;">Electrical Engineering</span></div><span class="course-term">Winter 2015</span></li>
       </ul>
@@ -276,8 +289,8 @@ footer{background:var(--navy);color:#d9e7f3;text-align:center;padding:25px 20px}
     <section class="card additional-teaching">
       <img class="additional-logo" src="fast-nuces-logo.png" alt="National University of Computer and Emerging Sciences (FAST-NUCES) logo">
       <h2 class="section-title">National University of Computer and Emerging Sciences (FAST-NUCES)</h2>
-      <p class="institution-note">Lahore Campus, Pakistan<br> Visiting Mathematics Faculty | 2014–2016</p>
-      <p>I taught calculus and discrete structures to CS undergraduate students.</p>
+      <p class="institution-note">Lahore Campus, Pakistan<br>Teaching appointments | 2014–2016</p>
+      <p>I taught calculus and discrete structures.</p>
       <ul class="course-list">
         <li><div><span class="course-title">MT101 — Calculus I</span><br><span style="color:var(--muted);font-size:.92rem;">Section CS-E</span></div><span class="course-term">Fall 2016</span></li>
         <li><div><span class="course-title">Discrete Structures</span></div><span class="course-term">Fall 2015</span></li>
