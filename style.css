@@ -44,9 +44,16 @@ nav.shared-nav { position: sticky; top: 0; z-index: 1000; background: #243b53; }
 .shared-nav a:hover, .shared-nav a.active { background: #3d6f9e; }
 
 /* Page-specific header photographs */
+/* Previous Home background (backup):
 body.page-index header.shared-banner {
   background-image: url("https://images.unsplash.com/photo-1724169913051-49f6ff76a070?auto=format&fit=crop&fm=jpg&q=80&w=1800");
   background-position: center 58%;
+}
+*/
+body.page-index header.shared-banner {
+  background-image: url("four-seasons.webp");
+  background-position: center 48%;
+  background-size: cover;
 }
 body.page-education header.shared-banner {
   background-image: url("https://images.unsplash.com/photo-1631549623760-32e83c5dd5da?auto=format&fit=crop&fm=jpg&q=80&w=1800");
