@@ -141,3 +141,30 @@ body[class*="page-"] main .section-title { border-bottom-color: color-mix(in srg
 body.page-index main .update-note { padding: 15px 22px; border-top-width: 1px; text-align: center; }
 body.page-index main .update-note p { margin: 0; color: #536373; font-style: italic; }
 @media(max-width:650px) { body[class*="page-"] { background-attachment: scroll; } }
+
+
+/* Home only: mathematical watermarks in the outer margins.
+   No changes to the header, central content, or other pages. */
+@media (min-width: 1320px) {
+  body.page-index main { position: relative; }
+  body.page-index main::before, body.page-index main::after {
+    content: "";
+    position: absolute;
+    top: 28px;
+    width: min(240px, calc((100vw - 1080px)/2 - 30px));
+    height: 560px;
+    pointer-events: none;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    opacity: .24;
+  }
+  body.page-index main::before {
+    right: calc(100% + 4px);
+    background-image: url("home-chess-hanoi.svg");
+  }
+  body.page-index main::after {
+    left: calc(100% + 4px);
+    background-image: url("home-fibonacci.svg");
+  }
+}

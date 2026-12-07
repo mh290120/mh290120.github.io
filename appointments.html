@@ -139,6 +139,22 @@ footer {
 @media(max-width:800px) {
   .card { padding: 22px 18px; }
 }
+
+/* University logos within expandable appointment summaries. */
+.appointment-summary { display:inline-grid; grid-template-columns:150px minmax(0,1fr); align-items:center; gap:22px; width:calc(100% - 24px); vertical-align:middle; }
+.appointment-logo { display:flex; align-items:center; justify-content:center; height:82px; padding:8px; background:#fff; border:1px solid #e1e7ed; border-radius:6px; }
+.appointment-logo img { display:block; max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; }
+.appointment-heading { min-width:0; }
+summary:focus-visible { outline:2px solid var(--blue); outline-offset:-3px; }
+@media(max-width:650px) {
+  summary { padding:14px 12px; }
+  .appointment-summary { grid-template-columns:85px minmax(0,1fr); gap:12px; }
+  .appointment-logo { height:66px; padding:5px; }
+}
+@media(max-width:380px) {
+  .appointment-summary { grid-template-columns:1fr; }
+  .appointment-logo { width:110px; }
+}
 </style>
 <link rel="stylesheet" href="style.css?v=8">
 </head>
@@ -154,13 +170,15 @@ footer {
 <h2>Academic Appointments</h2>
 
 <p>
-A chronological overview of my academic appointments
-in teaching and research.
+An overview of my academic appointments in teaching and research across seven universities in Canada, the United States, and Pakistan.
 Click on an appointment to view additional details.
 </p>
   
 <details>
   <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="dalhousie-logo.png" alt="Dalhousie University logo"></span>
+      <span class="appointment-heading">
     <strong>
       Instructor of Record, Teaching Assistant,
       and Marker
@@ -169,6 +187,8 @@ Click on an appointment to view additional details.
       Dalhousie University, Halifax, Canada
     </span>
     <span class="dates">2023–Present</span>
+        </span>
+    </span>
   </summary>
 
   <div class="appointment-description">
@@ -211,12 +231,17 @@ Click on an appointment to view additional details.
 
 <details>
   <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="msvu-logo.png" alt="Mount Saint Vincent University logo"></span>
+      <span class="appointment-heading">
     <strong>Instructor of Record</strong>
     <span class="institution">
       Mount Saint Vincent University,
       Halifax, Nova Scotia, Canada
     </span>
     <span class="dates">Fall 2024</span>
+        </span>
+    </span>
   </summary>
 
   <div class="appointment-description">
@@ -234,12 +259,17 @@ Click on an appointment to view additional details.
 <div>
   <details>
     <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="gcu-logo.png" alt="Government College University Lahore logo"></span>
+      <span class="appointment-heading">
       <strong>Associate Professor of Mathematics</strong>
       <span class="institution">
         Government College University Lahore, Pakistan
       </span>
       <span class="dates">February 2021–Present (on approved study leave since August 2023)</span>
-    </summary>
+          </span>
+    </span>
+  </summary>
 
     <div class="appointment-description">
       <p>
@@ -260,30 +290,39 @@ Click on an appointment to view additional details.
 
 <details>
   <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="tulane-logo.png" alt="Tulane University logo"></span>
+      <span class="appointment-heading">
     <strong>
       Visiting Postdoctoral Fellow and
-      Adjunct Assistant Professor
+      Adjunct Assistant Professor of Mathematics
     </strong>
     <span class="institution">
       Tulane University, New Orleans, USA
     </span>
-    <span class="dates">2019–2020</span>
+    <span class="dates">August 2019–August 2020</span>
+        </span>
+    </span>
   </summary>
   <div class="appointment-description">
     <p>
-      Postdoctoral research, academic collaboration,
-      and university-level teaching.
+      Conducted postdoctoral research and academic collaboration, and taught Calculus and Abstract Algebra.
     </p>
   </div>
 </details>
 
 <details>
   <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="gcu-logo.png" alt="Government College University Lahore logo"></span>
+      <span class="appointment-heading">
     <strong>Assistant Professor of Mathematics</strong>
     <span class="institution">
       Government College University Lahore, Pakistan
     </span>
     <span class="dates">June 2014–February 2021</span>
+        </span>
+    </span>
   </summary>
   <div class="appointment-description">
     <p>
@@ -294,11 +333,48 @@ Click on an appointment to view additional details.
 
 <details>
   <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="fast-nuces-logo.png" alt="National University of Computer and Emerging Sciences logo"></span>
+      <span class="appointment-heading">
+    <strong>Visiting Mathematics Faculty</strong>
+    <span class="institution">National University of Computer and Emerging Sciences (FAST-NUCES), Lahore Campus, Pakistan</span>
+    <span class="dates">Fall 2014, Fall 2015 and Fall 2016</span>
+        </span>
+    </span>
+  </summary>
+  <div class="appointment-description">
+    <p>Taught Discrete Structures in Fall 2014 and Fall 2015, and MT101 — Calculus I (section CS-E) in Fall 2016.</p>
+  </div>
+</details>
+
+<details>
+  <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="itu-logo.png" alt="Information Technology University logo"></span>
+      <span class="appointment-heading">
+    <strong>Visiting Mathematics Faculty</strong>
+    <span class="institution">Information Technology University (ITU), Lahore, Pakistan</span>
+    <span class="dates">Winter 2015</span>
+        </span>
+    </span>
+  </summary>
+  <div class="appointment-description">
+    <p>Taught Complex Variables and Transforms to Electrical Engineering students.</p>
+  </div>
+</details>
+
+<details>
+  <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="gcu-logo.png" alt="Government College University Lahore logo"></span>
+      <span class="appointment-heading">
     <strong>Lecturer in Mathematics</strong>
     <span class="institution">
       Government College University Lahore, Pakistan
     </span>
     <span class="dates">August 2007–June 2014</span>
+        </span>
+    </span>
   </summary>
   <div class="appointment-description">
     <p>
@@ -309,17 +385,21 @@ Click on an appointment to view additional details.
 
 <details>
   <summary>
+    <span class="appointment-summary">
+      <span class="appointment-logo"><img src="comsats-logo.png" alt="COMSATS Institute of Information Technology logo"></span>
+      <span class="appointment-heading">
     <strong>Lecturer</strong>
     <span class="institution">
       COMSATS Institute of Information Technology,
       Lahore Campus, Pakistan
     </span>
-    <span class="dates">March–July 2007</span>
+    <span class="dates">March 1–July 31, 2007</span>
+        </span>
+    </span>
   </summary>
   <div class="appointment-description">
     <p>
-      University-level teaching and related
-      academic responsibilities.
+      Taught Differential Equations to Electrical Engineering students (one section) and Calculus to Chemical Engineering students (two sections). The institution is now known as COMSATS University Islamabad.
     </p>
   </div>
 </details>
